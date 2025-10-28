@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b1021;
+  --card: #11162a;
+  --text: #e5e7eb;
+  --muted: #9aa0aa;
+  --accent: #6ee7b7;
+}
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
